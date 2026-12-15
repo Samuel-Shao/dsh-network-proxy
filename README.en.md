@@ -41,19 +41,33 @@ The plugin reuses DSH's own `@deepseek-ai/dsh-http-proxy`: the same policy parsi
 
 ## Installation
 
-Install from the DSH plugin market by searching for `dsh-network-proxy`, or from a terminal:
+### From the DSH UI (recommended)
+
+1. Open the **Plugins** page in DSH and choose **Add plugin → Install a third-party plugin**.
+2. In the **Package name or address** field, paste this repository's URL:
+
+   ```
+   https://github.com/Samuel-Shao/dsh-network-proxy
+   ```
+
+   `github:Samuel-Shao/dsh-network-proxy` also works.
+3. Click **Install**, then reload the DSH window.
+
+> Do not enter just `dsh-network-proxy`: that is an npm package name, and a third-party plugin with the same name exists on npm, so installing by name gets that one instead of this repository. This plugin is distributed through GitHub only and is not published to npm.
+
+After installing, open Settings → General to find the **Network proxy** row.
+
+### Command line / local development
 
 ```sh
 dsh plugin --profile desktop add github:Samuel-Shao/dsh-network-proxy
 ```
 
-Local directory / development:
+Local directory:
 
 ```sh
 dsh plugin --profile desktop add link:F:\path\to\dsh-network-proxy
 ```
-
-After installing, reload the DSH window and open Settings → General to find the **Network proxy** row.
 
 ## Requirements
 

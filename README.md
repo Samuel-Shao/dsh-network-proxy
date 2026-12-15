@@ -41,19 +41,33 @@
 
 ## 安装
 
-在 DSH 插件市场搜索 `dsh-network-proxy` 安装，或从终端：
+### 在 DSH 界面里安装（推荐）
+
+1. 打开 DSH 的「插件」页，点击「添加插件」→「安装第三方插件」。
+2. 在「包名或地址」输入框里粘贴本仓库地址：
+
+   ```
+   https://github.com/Samuel-Shao/dsh-network-proxy
+   ```
+
+   也可以填 `github:Samuel-Shao/dsh-network-proxy`。
+3. 点击「安装」，完成后刷新 DSH 窗口。
+
+> 注意：不要只填 `dsh-network-proxy`。那是一个 npm 包名，npm 上另有一个同名的第三方插件，按名字安装会装到它而不是本仓库；本插件目前只通过 GitHub 分发，未发布到 npm。
+
+安装后打开「设置 → 通用」，即可看到「网络代理」一行。
+
+### 命令行 / 本地开发
 
 ```sh
 dsh plugin --profile desktop add github:Samuel-Shao/dsh-network-proxy
 ```
 
-本地目录 / 开发调试：
+本地目录：
 
 ```sh
 dsh plugin --profile desktop add link:F:\path\to\dsh-network-proxy
 ```
-
-安装后刷新 DSH 窗口，打开「设置 → 通用」，即可看到「网络代理」一行。
 
 ## 环境要求
 
