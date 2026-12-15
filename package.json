@@ -1,0 +1,48 @@
+{
+  "name": "dsh-network-proxy",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Outbound HTTP/HTTPS proxy selection for DeepSeek Harness on Windows: direct, a manual proxy server, or the Windows system proxy, configured from a row under Settings and applied without a restart.",
+  "keywords": ["dsh-plugin", "deepseek-harness", "dsh", "proxy", "http-proxy", "windows", "settings"],
+  "license": "MIT",
+  "author": "Samuel-Shao",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Samuel-Shao/dsh-network-proxy.git"
+  },
+  "homepage": "https://github.com/Samuel-Shao/dsh-network-proxy#readme",
+  "os": ["win32"],
+  "engines": {
+    "dsh": ">=0.3.0-0 <0.4.0-0",
+    "node": ">=22"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client/client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "assets/icon-256.png",
+    "README.md",
+    "README.en.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    }
+  }
+}

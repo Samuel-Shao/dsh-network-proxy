@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Network proxy",
+    "description": "Choose how DeepSeek Harness reaches the network: directly, through a manual HTTP/HTTPS proxy server, or through the Windows system proxy. Pick the mode under Settings → General; changes apply immediately."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "网络代理",
+    "description": "让 DeepSeek Harness 的出站 HTTP/HTTPS 请求直连、走指定代理服务器或跟随 Windows 系统代理。在「设置 → 通用」里选择方式、填写代理地址并即时生效。"
+  }
+}
